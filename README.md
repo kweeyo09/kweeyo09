@@ -4,7 +4,7 @@
 
 **Designer who likes to code.**
 
-[kixizz.com](https://www.kixizz.com/flowers) · [LinkedIn](https://www.linkedin.com/in/kiki-qiqi-zhang-611b98240) · 中文 / English
+[kixizz.com](https://www.kixizz.com/flowers) · [LinkedIn](https://www.linkedin.com/in/kiki-zhang058) · 中文 / English
 
 </div>
 
